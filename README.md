@@ -140,6 +140,16 @@ voice-cut transcript.md
 
 ---
 
+## 七、 AI Agent 协同（Skill 支持）
+
+本项目内置了完整的 AI Agent 技能说明书：[skills/voiceover-audio-cutter/SKILL.md](skills/voiceover-audio-cutter/SKILL.md)。  
+如果你使用 **Antigravity、Claude Code、Cursor** 等 AI 助手，只需加载该 Skill，即可让 AI 自动帮你：
+- 调用 `voice-transcribe` / `voice-cut` / `voice-mix` / `voice-scale`
+- 批量校准 `transcript.md` 与字幕中的中英文科技专有名词
+- 自动识别口误、重复句与废话，并加上 `~~删除线~~` 交给引擎无损剪切
+
+---
+
 ## License
 
 本项目采用 [MIT License](LICENSE) 开源。
