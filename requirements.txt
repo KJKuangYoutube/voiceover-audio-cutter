@@ -1,0 +1,4 @@
+numpy>=1.24.0
+soundfile>=0.12.1
+# macOS (Apple Silicon) 请额外安装: mlx-whisper>=0.4.0
+# Windows / Linux 请额外安装: faster-whisper>=1.0.0
